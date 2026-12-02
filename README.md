@@ -1,6 +1,5 @@
 # Focus+ — interface (React + Vite)
 
-Reescrita **somente da interface** do protótipo FocusPlus, com a mesma estética.
 
 ## Rodar
 ```bash
